@@ -1,9 +1,13 @@
 {
+  "name": "server",
+  "version": "1.0.0",
+  "description": "Reporting module - PDF and chart generation for the Autonomous Market Research Agent",
+  "scripts": {
+    "test:pdf": "node reporting/testPDF.js",
+    "test:charts": "node reporting/testCharts.js"
+  },
   "dependencies": {
-    "chart.js": "^4.5.1",
-    "chartjs-node-canvas": "^5.0.0",
-    "cors": "^2.8.6",
-    "express": "^5.2.1",
-    "pdfkit": "^0.19.1"
+    "axios": "^1.7.2",
+    "pdfkit": "^0.15.0"
   }
 }
